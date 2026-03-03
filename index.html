@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>SsangYong Ankara - Dijital Strateji ve Teklif Raporu</title>
+    <title>2Y Otomotiv - Dijital Strateji ve Teklif Raporu</title>
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
     <!-- Tailwind CSS -->
@@ -61,7 +61,7 @@
         <div class="p-4 md:p-6 border-b border-slate-800 flex justify-between items-center md:block bg-slate-900 relative z-20">
             <div>
                 <h1 class="text-3xl md:text-5xl tracking-wide logo-font leading-none">
-                    SSANGYONG<br class="hidden md:block"><span class="text-blue-500 md:block mt-1">ANKARA</span>
+                    SSANGYONG<br class="hidden md:block"><span class="text-blue-500 md:block mt-1">2Y OTOMOTİV</span>
                 </h1>
                 <p class="text-[9px] md:text-[11px] text-slate-400 mt-1 md:mt-2 uppercase tracking-widest font-semibold">Dijital Büyüme Stratejisi</p>
             </div>
@@ -73,25 +73,21 @@
                 <i data-lucide="crosshair" class="w-4 h-4 md:w-5 md:h-5"></i>
                 <span class="font-medium whitespace-nowrap">Marka & Hedef</span>
             </button>
-            <button onclick="showTab('kitle', this)" class="sidebar-item w-auto md:w-full flex-shrink-0 flex items-center space-x-2 md:space-x-3 px-3 md:px-4 py-2.5 md:py-3 rounded-lg transition-all text-slate-300 hover:bg-slate-800 hover:text-white text-sm md:text-base">
-                <i data-lucide="users" class="w-4 h-4 md:w-5 md:h-5"></i>
-                <span class="font-medium whitespace-nowrap">Hedef Kitle</span>
-            </button>
             <button onclick="showTab('seo', this)" class="sidebar-item w-auto md:w-full flex-shrink-0 flex items-center space-x-2 md:space-x-3 px-3 md:px-4 py-2.5 md:py-3 rounded-lg transition-all text-slate-300 hover:bg-slate-800 hover:text-white text-sm md:text-base">
-                <i data-lucide="map-pin" class="w-4 h-4 md:w-5 md:h-5"></i>
-                <span class="font-medium whitespace-nowrap">Lokal SEO & Harita</span>
+                <i data-lucide="search" class="w-4 h-4 md:w-5 md:h-5"></i>
+                <span class="font-medium whitespace-nowrap">SEO Yönetimi</span>
             </button>
             <button onclick="showTab('sosyal', this)" class="sidebar-item w-auto md:w-full flex-shrink-0 flex items-center space-x-2 md:space-x-3 px-3 md:px-4 py-2.5 md:py-3 rounded-lg transition-all text-slate-300 hover:bg-slate-800 hover:text-white text-sm md:text-base">
                 <i data-lucide="smartphone" class="w-4 h-4 md:w-5 md:h-5"></i>
                 <span class="font-medium whitespace-nowrap">Sosyal Medya</span>
             </button>
+            <button onclick="showTab('reklam', this)" class="sidebar-item w-auto md:w-full flex-shrink-0 flex items-center space-x-2 md:space-x-3 px-3 md:px-4 py-2.5 md:py-3 rounded-lg transition-all text-slate-300 hover:bg-slate-800 hover:text-white text-sm md:text-base">
+                <i data-lucide="bar-chart-2" class="w-4 h-4 md:w-5 md:h-5"></i>
+                <span class="font-medium whitespace-nowrap">Reklam & KPI</span>
+            </button>
             <button onclick="showTab('takvim', this)" class="sidebar-item w-auto md:w-full flex-shrink-0 flex items-center space-x-2 md:space-x-3 px-3 md:px-4 py-2.5 md:py-3 rounded-lg transition-all text-slate-300 hover:bg-slate-800 hover:text-white text-sm md:text-base">
                 <i data-lucide="calendar-days" class="w-4 h-4 md:w-5 md:h-5"></i>
                 <span class="font-medium whitespace-nowrap">Aylık Takvim</span>
-            </button>
-            <button onclick="showTab('reklam', this)" class="sidebar-item w-auto md:w-full flex-shrink-0 flex items-center space-x-2 md:space-x-3 px-3 md:px-4 py-2.5 md:py-3 rounded-lg transition-all text-slate-300 hover:bg-slate-800 hover:text-white text-sm md:text-base">
-                <i data-lucide="bar-chart-2" class="w-4 h-4 md:w-5 md:h-5"></i>
-                <span class="font-medium whitespace-nowrap">Dijital Reklamlar</span>
             </button>
             <button onclick="showTab('fiyat', this)" class="sidebar-item w-auto md:w-full flex-shrink-0 flex items-center space-x-2 md:space-x-3 px-3 md:px-4 py-2.5 md:py-3 rounded-lg transition-all text-slate-300 hover:bg-slate-800 hover:text-white bg-blue-900/40 border border-blue-800/50 text-sm md:text-base md:mt-2">
                 <i data-lucide="file-check" class="w-4 h-4 md:w-5 md:h-5 text-blue-400"></i>
@@ -106,7 +102,7 @@
                 <span class="text-xs text-slate-200 font-bold tracking-wider">MUIMEDYA</span>
             </div>
             <p class="text-[9px] text-slate-500 leading-relaxed italic">
-                Bu rapor SsangYong Ankara Bayisi için özel olarak hazırlanmıştır.<br/>
+                Bu rapor 2Y Otomotiv için özel olarak hazırlanmıştır.<br/>
                 © 2026 Dijital Performans Ajansı. Tüm Hakları Saklıdır.
             </p>
         </div>
@@ -115,118 +111,69 @@
     <!-- Main Content -->
     <main class="flex-1 w-full p-4 sm:p-6 md:p-10 overflow-x-hidden pb-12 md:pb-10">
         <header class="mb-6 md:mb-10 border-b border-slate-200 pb-4 md:pb-6">
-            <h2 id="page-title" class="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-800 capitalize leading-tight">Marka Özeti ve Hedefler</h2>
-            <p class="text-sm md:text-base text-slate-500 mt-2">Güney Kore mühendisliğini Ankara'nın yollarıyla buluşturan dijital güç.</p>
+            <h2 id="page-title" class="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-800 capitalize leading-tight">2Y Otomotiv & Mui Medya İş Birliği</h2>
+            <p class="text-sm md:text-base text-slate-500 mt-2">Güney Kore mühendisliğini Türkiye'nin yollarıyla buluşturan dijital güç.</p>
         </header>
 
-        <!-- --- TAB: ÖZET --- -->
+        <!-- --- TAB: ÖZET (1. HEDEF) --- -->
         <div id="ozet" class="tab-content active space-y-6">
             <div class="bg-white p-5 md:p-8 rounded-xl md:rounded-2xl shadow-sm border border-slate-100">
                 <h3 class="text-lg md:text-xl font-bold text-slate-800 mb-3 md:mb-4 flex items-center">
-                    <i data-lucide="target" class="text-blue-600 mr-2 w-5 h-5 md:w-6 md:h-6"></i> Temel Yaklaşım
+                    <i data-lucide="target" class="text-blue-600 mr-2 w-5 h-5 md:w-6 md:h-6"></i> 1. Hedef: Ankara Sınırlarını Aşan Satış Hacmi
                 </h3>
                 <p class="text-sm md:text-base text-slate-600 leading-relaxed mb-4 md:mb-6">
-                    SsangYong (KGM), özellikle SUV ve Pick-up (Torres, Rexton, Musso Grand) segmentlerinde sağlamlık, güvenlik ve fiyat/performans avantajıyla öne çıkmaktadır. Ankara bayimizin temel dijital hedefi: <strong>Sadece bir otomobil sergilemek değil; test sürüşü taleplerini (Lead) maksimize etmek ve showroom trafiğini artırmaktır.</strong>
+                    <strong>2Y Otomotiv’in</strong> sadece fiziksel lokasyonuyla sınırlı kalmayıp, Türkiye genelindeki SsangYong/KGM talebini yakalamasını sağlayacak bir yapı kuruyoruz. Amacımız; stok avantajı ve güven faktörünü dijital kanallarla tüm Türkiye’ye yayarak <strong>"mesafeli satış"</strong> potansiyelini maksimize etmektir.
                 </p>
                 <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6 mt-6">
-                    <div class="bg-slate-50 p-4 md:p-5 rounded-lg border border-slate-100 border-l-4 border-l-blue-600">
-                        <div class="text-blue-800 font-bold text-base md:text-lg mb-1">Ana Hedef</div>
-                        <div class="text-slate-700 text-xs md:text-sm leading-relaxed">Aylık test sürüşü taleplerini ve Ankara içi fiziksel showroom ziyaretlerini %200 artırmak.</div>
+                    <div class="bg-slate-50 p-4 md:p-5 rounded-lg border border-slate-100 border-l-4 border-l-green-500">
+                        <div class="text-green-800 font-bold text-base md:text-lg mb-1">Mesafeli Satış Ağı</div>
+                        <div class="text-slate-700 text-xs md:text-sm leading-relaxed">Sadece Ankara değil, Türkiye'nin her yerine dijitalden uzaktan sipariş/kapora alımı sağlamak.</div>
                     </div>
                     <div class="bg-slate-50 p-4 md:p-5 rounded-lg border border-slate-100 border-l-4 border-l-blue-600">
-                        <div class="text-blue-800 font-bold text-base md:text-lg mb-1">Odak Kanallar</div>
-                        <div class="text-slate-700 text-xs md:text-sm leading-relaxed">Lokal SEO (Google Haritalar), Google Arama Ağı (Niyet bazlı) ve Meta (İlgi alanı) Reklamları.</div>
+                        <div class="text-blue-800 font-bold text-base md:text-lg mb-1">Stok & Güven</div>
+                        <div class="text-slate-700 text-xs md:text-sm leading-relaxed">2Y Otomotiv'in güçlü stoğunu cazip kampanya içerikleriyle Türkiye geneline güvenle sunmak.</div>
                     </div>
-                    <div class="bg-slate-50 p-4 md:p-5 rounded-lg border border-slate-100 border-l-4 border-l-blue-600 sm:col-span-2 md:col-span-1">
-                        <div class="text-blue-800 font-bold text-base md:text-lg mb-1">Dönüşüm Odaklılık</div>
-                        <div class="text-slate-700 text-xs md:text-sm leading-relaxed">"Bu araba nasıl?" sorusunu, "Bu arabayı nerede test edebilirim?" aksiyonuna çevirmek.</div>
+                    <div class="bg-slate-50 p-4 md:p-5 rounded-lg border border-slate-100 border-l-4 border-l-purple-500 sm:col-span-2 md:col-span-1">
+                        <div class="text-purple-800 font-bold text-base md:text-lg mb-1">Dönüşüm Odaklılık</div>
+                        <div class="text-slate-700 text-xs md:text-sm leading-relaxed">Dijital iletişimi "Aracı Türkiye'nin neresine teslim edebilirsiniz?" aksiyonuna çevirmek.</div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- --- TAB: KİTLE --- -->
-        <div id="kitle" class="tab-content">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6">
-                <div class="bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
-                    <div class="w-10 h-10 md:w-12 md:h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mb-4"><i data-lucide="compass" class="w-5 h-5 md:w-6 md:h-6"></i></div>
-                    <h3 class="text-lg md:text-xl font-bold text-slate-800 mb-2 md:mb-3">Macera & Off-Road</h3>
-                    <div class="space-y-2 md:space-y-3 text-xs md:text-sm">
-                        <p><strong>Araç Odak:</strong> <span class="text-slate-600">Torres, Rexton, 4x4 Musso.</span></p>
-                        <p><strong>Motivasyon:</strong> <span class="text-slate-600">Hafta sonu doğaya kaçış, arazide güçlü hissetme, kamp kültürü.</span></p>
-                        <p><strong>İletişim Dili:</strong> <span class="text-slate-600">"Sınırları zorla", "Doğa seni çağırıyor."</span></p>
-                        <div class="pt-3 mt-3 border-t border-slate-100">
-                            <span class="text-[10px] md:text-xs font-bold text-slate-400 uppercase tracking-wider">Reklam Hedeflemesi</span>
-                            <p class="text-blue-700 font-semibold mt-1">Kampçılık, Doğa Sporları.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
-                    <div class="w-10 h-10 md:w-12 md:h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mb-4"><i data-lucide="briefcase" class="w-5 h-5 md:w-6 md:h-6"></i></div>
-                    <h3 class="text-lg md:text-xl font-bold text-slate-800 mb-2 md:mb-3">Ticaret & Esnaf</h3>
-                    <div class="space-y-2 md:space-y-3 text-xs md:text-sm">
-                        <p><strong>Araç Odak:</strong> <span class="text-slate-600">Musso Grand (Pick-up).</span></p>
-                        <p><strong>Motivasyon:</strong> <span class="text-slate-600">Dayanıklılık, taşıma kapasitesi, vergi avantajı, şantiye performansı.</span></p>
-                        <p><strong>İletişim Dili:</strong> <span class="text-slate-600">"İşinizin yeni gücü", "Yarı yolda bırakmaz."</span></p>
-                        <div class="pt-3 mt-3 border-t border-slate-100">
-                            <span class="text-[10px] md:text-xs font-bold text-slate-400 uppercase tracking-wider">Reklam Hedeflemesi</span>
-                            <p class="text-blue-700 font-semibold mt-1">KOBİ'ler, Şantiye Şefleri.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
-                    <div class="w-10 h-10 md:w-12 md:h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mb-4"><i data-lucide="users" class="w-5 h-5 md:w-6 md:h-6"></i></div>
-                    <h3 class="text-lg md:text-xl font-bold text-slate-800 mb-2 md:mb-3">Aile & Şehir İçi</h3>
-                    <div class="space-y-2 md:space-y-3 text-xs md:text-sm">
-                        <p><strong>Araç Odak:</strong> <span class="text-slate-600">Korando, Tivoli.</span></p>
-                        <p><strong>Motivasyon:</strong> <span class="text-slate-600">Geniş hacim, güvenlik asistanları, şehir içi kolaylık, şıklık.</span></p>
-                        <p><strong>İletişim Dili:</strong> <span class="text-slate-600">"Aileniz güvende", "Şehrin yeni yıldızı."</span></p>
-                        <div class="pt-3 mt-3 border-t border-slate-100">
-                            <span class="text-[10px] md:text-xs font-bold text-slate-400 uppercase tracking-wider">Reklam Hedeflemesi</span>
-                            <p class="text-blue-700 font-semibold mt-1">Ebeveynler, SUV Arayanlar.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- --- TAB: SEO & HARİTA --- -->
+        <!-- --- TAB: SEO --- -->
         <div id="seo" class="tab-content space-y-6">
             <div class="bg-gradient-to-br from-slate-900 to-slate-800 rounded-xl md:rounded-2xl p-5 md:p-8 text-white shadow-lg overflow-hidden">
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-4 md:mb-6">
-                    <h3 class="text-xl md:text-2xl font-bold order-2 sm:order-1 mt-4 sm:mt-0">Lokal SEO & Google Haritalar Optimizasyonu</h3>
-                    <div class="bg-blue-500/20 p-2 md:p-3 rounded-full inline-block order-1 sm:order-2 self-start sm:self-auto"><i data-lucide="map" class="text-blue-400 w-6 h-6 md:w-8 md:h-8"></i></div>
+                    <h3 class="text-xl md:text-2xl font-bold order-2 sm:order-1 mt-4 sm:mt-0">D. SEO (Arama Motoru Optimizasyonu)</h3>
+                    <div class="bg-blue-500/20 p-2 md:p-3 rounded-full inline-block order-1 sm:order-2 self-start sm:self-auto"><i data-lucide="search" class="text-blue-400 w-6 h-6 md:w-8 md:h-8"></i></div>
                 </div>
-                <p class="text-sm md:text-base text-slate-300 mb-6 leading-relaxed">Bayimizin konumu <em>(Macunköy, Yenimahalle)</em> "Ankara SsangYong Bayisi" veya "Ankara sıfır SUV" aramalarında ilk sırada çıkmalı.</p>
+                <p class="text-sm md:text-base text-slate-300 mb-6 leading-relaxed">2Y Otomotiv'i hem bulunduğu lokasyonda domine ettirecek hem de Türkiye çapında KGM/SsangYong aramalarında zirveye taşıyacak altyapı.</p>
                 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
                     <div class="bg-white/10 p-4 md:p-5 rounded-lg border border-white/10">
-                        <h4 class="font-bold text-blue-400 flex items-center mb-3 text-sm md:text-base"><i data-lucide="check-circle" class="w-4 h-4 md:w-5 md:h-5 mr-2"></i> Harita (My Business) Stratejisi</h4>
+                        <h4 class="font-bold text-blue-400 flex items-center mb-3 text-sm md:text-base"><i data-lucide="map-pin" class="w-4 h-4 md:w-5 md:h-5 mr-2"></i> Lokal & Ulusal Görünürlük</h4>
                         <ul class="space-y-3 text-xs md:text-sm text-slate-200">
                             <li class="flex items-start">
-                                <span class="font-semibold block sm:inline mt-0.5 sm:mt-0 mr-1 min-w-[75px]">Hedef URL:</span> 
-                                <a href="https://maps.app.goo.gl/1Za3mYdujSvgmE4o6" target="_blank" class="text-blue-300 hover:underline break-all">https://maps.app.goo.gl/1Za3mYdujSvgmE4o6</a>
+                                <span class="font-semibold block sm:inline mt-0.5 sm:mt-0 mr-1 min-w-[75px]">Lokal:</span> 
+                                <span>"Ankara SsangYong Bayi" kelimesinde yerel dominasyon sağlama.</span>
                             </li>
                             <li class="flex items-start">
-                                <span class="font-semibold block sm:inline mt-0.5 sm:mt-0 mr-1 min-w-[75px]">Güncelleme:</span> 
-                                <span>Yeni araç teslimat fotoları ve müşteri yorumlarına (review) anında profesyonel yanıtlar.</span>
-                            </li>
-                            <li class="flex items-start">
-                                <span class="font-semibold block sm:inline mt-0.5 sm:mt-0 mr-1 min-w-[75px]">Hizmetler:</span> 
-                                <span>Harita profiline "Test Sürüşü", "Sıfır Araç Satışı", "Yetkili Servis" sekmelerinin eklenmesi.</span>
+                                <span class="font-semibold block sm:inline mt-0.5 sm:mt-0 mr-1 min-w-[75px]">Ulusal:</span> 
+                                <span>"KGM, SsangYong KGM, SsangYong" gibi genel aramalarda 2Y Otomotiv’in web sitesini Türkiye genelinde üst sıralara taşıma.</span>
                             </li>
                         </ul>
                     </div>
                     <div class="bg-white/10 p-4 md:p-5 rounded-lg border border-white/10">
-                        <h4 class="font-bold text-blue-400 flex items-center mb-3 text-sm md:text-base"><i data-lucide="search" class="w-4 h-4 md:w-5 md:h-5 mr-2"></i> Organik Arama (SEO)</h4>
+                        <h4 class="font-bold text-blue-400 flex items-center mb-3 text-sm md:text-base"><i data-lucide="car" class="w-4 h-4 md:w-5 md:h-5 mr-2"></i> Model Odaklı Sayfalar</h4>
                         <ul class="space-y-3 text-xs md:text-sm text-slate-200">
                             <li class="flex items-start">
-                                <span class="font-semibold block sm:inline mt-0.5 sm:mt-0 mr-1 min-w-[75px]">Kelimeler:</span> 
-                                <span>"Ankara SsangYong bayi", "Yenimahalle 4x4 araç", "Ankara Rexton fiyat".</span>
+                                <span class="font-semibold block sm:inline mt-0.5 sm:mt-0 mr-1 min-w-[75px]">Strateji:</span> 
+                                <span>Her model (Torres, Rexton, Musso vb.) için özel içerik kurgusu oluşturmak.</span>
                             </li>
                             <li class="flex items-start">
                                 <span class="font-semibold block sm:inline mt-0.5 sm:mt-0 mr-1 min-w-[75px]">Dönüşüm:</span> 
-                                <span>Sitedeki "Test Sürüşü Randevusu" butonlarının görünürlüğünün artırılması.</span>
+                                <span>Bilgi arayan kullanıcıyı henüz karar aşamasındayken yakalayıp 2Y Otomotiv'e yönlendirmek.</span>
                             </li>
                         </ul>
                     </div>
@@ -237,35 +184,103 @@
         <!-- --- TAB: SOSYAL MEDYA STRATEJİ --- -->
         <div id="sosyal" class="tab-content space-y-5 md:space-y-6">
             <div>
-                <h3 class="text-xl md:text-2xl font-bold text-slate-800">İletişim Dili & İçerik Direkleri</h3>
-                <p class="text-sm md:text-base text-slate-500 mt-2">Müşteri adayı showroom'a gelmeden önce aracı dijitalde hissetmeli. Samimi, premium ve güven verici bir ton kullanacağız.</p>
+                <h3 class="text-xl md:text-2xl font-bold text-slate-800">C. Sosyal Medya Yönetimi & İçerik Üretimi</h3>
+                <p class="text-sm md:text-base text-slate-500 mt-2">Müşteri adayı showroom'a gelmeden veya uzaktan sipariş vermeden önce aracı ve 2Y Otomotiv güvencesini dijitalde hissetmeli.</p>
             </div>
             
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
-                <div class="bg-white p-4 md:p-5 rounded-xl shadow-sm border border-slate-100 flex items-start space-x-3 md:space-x-4">
-                    <div class="text-blue-600 bg-blue-50 p-2 md:p-2.5 rounded-lg flex-shrink-0"><i data-lucide="steering-wheel" class="w-5 h-5 md:w-6 md:h-6"></i></div>
-                    <div><h4 class="font-bold text-slate-800 text-sm md:text-base">POV: Test Sürüşü</h4><p class="text-xs md:text-sm text-slate-600 mt-1">Sürücü gözünden araç içi deneyimi, sessizlik, teknolojik ekranların kullanımı.</p></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-5">
+                <div class="bg-white p-5 md:p-6 rounded-xl shadow-sm border border-slate-100 flex flex-col md:flex-row items-start md:items-center space-y-4 md:space-y-0 md:space-x-5">
+                    <div class="text-blue-600 bg-blue-50 p-3 rounded-xl flex-shrink-0"><i data-lucide="shield-check" class="w-6 h-6 md:w-8 md:h-8"></i></div>
+                    <div>
+                        <h4 class="font-bold text-slate-800 text-base md:text-lg">Güven Odaklı İletişim</h4>
+                        <p class="text-xs md:text-sm text-slate-600 mt-1.5 leading-relaxed">Showroom içi çekimler, müşteri teslimat anları ve profesyonel araç tanıtım videoları (Reels) ile markaya ve bayiye duyulan güveni zirveye taşıma.</p>
+                    </div>
                 </div>
-                <div class="bg-white p-4 md:p-5 rounded-xl shadow-sm border border-slate-100 flex items-start space-x-3 md:space-x-4">
-                    <div class="text-blue-600 bg-blue-50 p-2 md:p-2.5 rounded-lg flex-shrink-0"><i data-lucide="gift" class="w-5 h-5 md:w-6 md:h-6"></i></div>
-                    <div><h4 class="font-bold text-slate-800 text-sm md:text-base">Araç Teslimatları</h4><p class="text-xs md:text-sm text-slate-600 mt-1">Mutlu müşteri fotoğrafları/videoları sosyal kanıttır. Markaya olan güveni doğrudan artırır.</p></div>
+                <div class="bg-white p-5 md:p-6 rounded-xl shadow-sm border border-slate-100 flex flex-col md:flex-row items-start md:items-center space-y-4 md:space-y-0 md:space-x-5">
+                    <div class="text-blue-600 bg-blue-50 p-3 rounded-xl flex-shrink-0"><i data-lucide="megaphone" class="w-6 h-6 md:w-8 md:h-8"></i></div>
+                    <div>
+                        <h4 class="font-bold text-slate-800 text-base md:text-lg">Kampanya Duyuruları</h4>
+                        <p class="text-xs md:text-sm text-slate-600 mt-1.5 leading-relaxed">Kredi imkanları, takas desteği ve aylık KGM kampanyalarının hızlıca, çarpıcı bir şekilde görselleştirilerek doğru hedef kitleye ulaştırılması.</p>
+                    </div>
                 </div>
-                <div class="bg-white p-4 md:p-5 rounded-xl shadow-sm border border-slate-100 flex items-start space-x-3 md:space-x-4">
-                    <div class="text-blue-600 bg-blue-50 p-2 md:p-2.5 rounded-lg flex-shrink-0"><i data-lucide="shield-check" class="w-5 h-5 md:w-6 md:h-6"></i></div>
-                    <div><h4 class="font-bold text-slate-800 text-sm md:text-base">Güvenlik & Donanım</h4><p class="text-xs md:text-sm text-slate-600 mt-1">"Şerit takip sistemi nasıl çalışır?" gibi bilgilendirici kısa dikey videolar.</p></div>
+                <div class="bg-white p-5 md:p-6 rounded-xl shadow-sm border border-slate-100 flex flex-col md:flex-row items-start md:items-center space-y-4 md:space-y-0 md:space-x-5">
+                    <div class="text-blue-600 bg-blue-50 p-3 rounded-xl flex-shrink-0"><i data-lucide="steering-wheel" class="w-6 h-6 md:w-8 md:h-8"></i></div>
+                    <div>
+                        <h4 class="font-bold text-slate-800 text-base md:text-lg">POV: Deneyim & Donanım</h4>
+                        <p class="text-xs md:text-sm text-slate-600 mt-1.5 leading-relaxed">Sürücü gözünden araç içi deneyimi, sessizlik, güvenlik asistanlarının kullanımı ve teknolojik ekranların detaylı tanıtımları.</p>
+                    </div>
                 </div>
-                <div class="bg-white p-4 md:p-5 rounded-xl shadow-sm border border-slate-100 flex items-start space-x-3 md:space-x-4">
-                    <div class="text-blue-600 bg-blue-50 p-2 md:p-2.5 rounded-lg flex-shrink-0"><i data-lucide="car-front" class="w-5 h-5 md:w-6 md:h-6"></i></div>
-                    <div><h4 class="font-bold text-slate-800 text-sm md:text-base">Aesthetic / ASMR</h4><p class="text-xs md:text-sm text-slate-600 mt-1">Dış tasarım detayları, kapı kapanma sesi, farların yanış ritmi gibi yüksek kaliteli detaylar.</p></div>
-                </div>
-                <div class="bg-white p-4 md:p-5 rounded-xl shadow-sm border border-slate-100 flex items-start space-x-3 md:space-x-4 sm:col-span-2 lg:col-span-1">
-                    <div class="text-blue-600 bg-blue-50 p-2 md:p-2.5 rounded-lg flex-shrink-0"><i data-lucide="message-circle" class="w-5 h-5 md:w-6 md:h-6"></i></div>
-                    <div><h4 class="font-bold text-slate-800 text-sm md:text-base">İnteraktif Hikayeler</h4><p class="text-xs md:text-sm text-slate-600 mt-1">"Kırmızı Torres mi, Orman Yeşili mi?" gibi anketler ve soru-cevap etkinlikleri.</p></div>
+                <div class="bg-white p-5 md:p-6 rounded-xl shadow-sm border border-slate-100 flex flex-col md:flex-row items-start md:items-center space-y-4 md:space-y-0 md:space-x-5">
+                    <div class="text-blue-600 bg-blue-50 p-3 rounded-xl flex-shrink-0"><i data-lucide="message-circle" class="w-6 h-6 md:w-8 md:h-8"></i></div>
+                    <div>
+                        <h4 class="font-bold text-slate-800 text-base md:text-lg">İnteraktif İletişim</h4>
+                        <p class="text-xs md:text-sm text-slate-600 mt-1.5 leading-relaxed">"Kırmızı Torres mi, Orman Yeşili mi?" gibi anketler, soru-cevap etkinlikleri ve DM üzerinden sıcak etkileşim kuran hikaye (Story) akışları.</p>
+                    </div>
                 </div>
             </div>
         </div>
 
-        <!-- --- TAB: TAKVİM (YENİ) --- -->
+        <!-- --- TAB: REKLAM & KPI --- -->
+        <div id="reklam" class="tab-content">
+            <div class="mb-8">
+                <h3 class="text-xl md:text-2xl font-bold text-slate-800">2. Hizmet Başlıkları ve Dönüşüm Stratejisi</h3>
+                <p class="text-sm md:text-base text-slate-500 mt-2">Niyeti belli olan kitleyi yakalayan ve doğrudan satış verisine dönüştüren performans reklamları.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 md:gap-6 mb-8 md:mb-10">
+                <!-- Google Ads -->
+                <div class="bg-white p-5 md:p-8 rounded-xl md:rounded-2xl border-t-4 border-blue-500 shadow-sm relative overflow-hidden flex flex-col">
+                    <div class="absolute top-0 right-0 bg-blue-50 w-24 h-24 md:w-32 md:h-32 rounded-bl-full -z-0 opacity-80"></div>
+                    <div class="h-10 w-10 md:h-12 md:w-12 bg-blue-600 text-white rounded-lg flex items-center justify-center mb-4 md:mb-6 relative z-10"><i data-lucide="search" class="w-5 h-5 md:w-6 md:h-6"></i></div>
+                    <h3 class="font-bold text-lg md:text-xl mb-3 text-slate-800 relative z-10">A. Google Reklam Yönetimi</h3>
+                    <p class="text-slate-500 text-xs md:text-sm mb-4 font-semibold uppercase tracking-wider relative z-10">Arama Ağı & Performance Max</p>
+                    <ul class="text-xs md:text-sm text-slate-600 space-y-3 md:space-y-4 border-t pt-4 border-slate-100 relative z-10 flex-1">
+                        <li class="flex items-start"><i data-lucide="phone-call" class="w-4 h-4 md:w-5 md:h-5 text-blue-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span><strong>Doğrudan Telefon Araması:</strong> İlgili anahtar kelimelere "Bayi" gibi aramalar yapan kullanıcıları doğrudan satış temsilcinize bağlayan "Tıkla-Ara" butonlu reklamlar.</span></li>
+                        <li class="flex items-start"><i data-lucide="globe" class="w-4 h-4 md:w-5 md:h-5 text-blue-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span><strong>Şehir Dışı Hedefleme:</strong> Bayi ağının zayıf olduğu illerdeki SsangYong arama hacmini 2Y Otomotiv’e çekmek için stratejik coğrafi reklam yönetimi.</span></li>
+                        <li class="flex items-start"><i data-lucide="map-pin" class="w-4 h-4 md:w-5 md:h-5 text-blue-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span><strong>Mağaza Ziyareti:</strong> Ankara ve çevre illerdeki kullanıcılara navigasyon (Google Haritalar) üzerinden showroom yol tarifi aldırma odaklı kampanyalar.</span></li>
+                    </ul>
+                </div>
+
+                <!-- Meta Ads -->
+                <div class="bg-white p-5 md:p-8 rounded-xl md:rounded-2xl border-t-4 border-purple-500 shadow-sm relative overflow-hidden flex flex-col">
+                    <div class="absolute top-0 right-0 bg-purple-50 w-24 h-24 md:w-32 md:h-32 rounded-bl-full -z-0 opacity-80"></div>
+                    <div class="h-10 w-10 md:h-12 md:w-12 bg-purple-600 text-white rounded-lg flex items-center justify-center mb-4 md:mb-6 relative z-10"><i data-lucide="instagram" class="w-5 h-5 md:w-6 md:h-6"></i></div>
+                    <h3 class="font-bold text-lg md:text-xl mb-3 text-slate-800 relative z-10">B. Meta Reklam Yönetimi</h3>
+                    <p class="text-slate-500 text-xs md:text-sm mb-4 font-semibold uppercase tracking-wider relative z-10">Instagram & Facebook</p>
+                    <ul class="text-xs md:text-sm text-slate-600 space-y-3 md:space-y-4 border-t pt-4 border-slate-100 relative z-10 flex-1">
+                        <li class="flex items-start"><i data-lucide="clipboard-list" class="w-4 h-4 md:w-5 md:h-5 text-purple-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span><strong>Potansiyel Müşteri Formları (Lead Gen):</strong> Araçla ilgilenen kişilerin web sitesine gitmesine gerek kalmadan; Ad-Soyad, Telefon ve İlgilendiği Model bilgilerini bıraktığı hızlı form yapıları.</span></li>
+                        <li class="flex items-start"><i data-lucide="layout-grid" class="w-4 h-4 md:w-5 md:h-5 text-purple-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span><strong>Dönüşüm Odaklı Katalog:</strong> Mevcut stoktaki araçların (Musso, Korando, vb.) teknik detay ve fiyat avantajlarını içeren, doğrudan DM veya WhatsApp'a yönlendiren görsel setleri.</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- KPI SECTION -->
+            <div class="bg-slate-900 rounded-xl md:rounded-2xl p-6 md:p-10 text-white shadow-xl">
+                <div class="text-center mb-6 md:mb-8">
+                    <h3 class="text-xl md:text-3xl font-bold text-white">3. Ölçümlenebilir Sonuçlar (KPI)</h3>
+                    <p class="text-sm md:text-base text-slate-400 mt-2">Hizmetimizin başarısını sadece beğeniyle değil, şu 3 ana veriyle takip ediyoruz:</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-6">
+                    <div class="bg-slate-800/50 p-5 md:p-6 rounded-xl border border-slate-700 text-center hover:bg-slate-800 transition-colors">
+                        <div class="mx-auto w-12 h-12 bg-blue-500/20 text-blue-400 rounded-full flex items-center justify-center mb-4"><i data-lucide="phone-call" class="w-6 h-6"></i></div>
+                        <h4 class="font-bold text-lg mb-2">Gelen Arama Sayısı</h4>
+                        <p class="text-xs md:text-sm text-slate-400">Doğrudan satış ekibinize yönlenen çağrı trafiği.</p>
+                    </div>
+                    <div class="bg-slate-800/50 p-5 md:p-6 rounded-xl border border-slate-700 text-center hover:bg-slate-800 transition-colors transform sm:scale-105 shadow-lg border-b-4 border-b-green-500">
+                        <div class="mx-auto w-12 h-12 bg-green-500/20 text-green-400 rounded-full flex items-center justify-center mb-4"><i data-lucide="file-check-2" class="w-6 h-6"></i></div>
+                        <h4 class="font-bold text-lg mb-2">Sıcak Satış Datası</h4>
+                        <p class="text-xs md:text-sm text-slate-400">Sosyal medyadan form dolduran nitelikli potansiyel müşteri sayısı.</p>
+                    </div>
+                    <div class="bg-slate-800/50 p-5 md:p-6 rounded-xl border border-slate-700 text-center hover:bg-slate-800 transition-colors">
+                        <div class="mx-auto w-12 h-12 bg-purple-500/20 text-purple-400 rounded-full flex items-center justify-center mb-4"><i data-lucide="mouse-pointer-click" class="w-6 h-6"></i></div>
+                        <h4 class="font-bold text-lg mb-2">Dijital Ayak İzi</h4>
+                        <p class="text-xs md:text-sm text-slate-400">Harita üzerinden alınan yol tarifleri ve web sitesi etkileşimleri.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- --- TAB: TAKVİM --- -->
         <div id="takvim" class="tab-content space-y-6">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-2">
                 <div>
@@ -282,13 +297,13 @@
                 <!-- Hafta 1 -->
                 <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
                     <div class="bg-slate-50 px-4 py-3 border-b border-slate-200 font-bold text-slate-700 flex justify-between items-center">
-                        <span>1. Hafta (Odak: Farkındalık & İlham)</span>
+                        <span>1. Hafta (Odak: Farkındalık & Kampanya)</span>
                     </div>
                     <div class="p-0">
                         <ul class="divide-y divide-slate-100 text-xs md:text-sm">
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-green-500 mr-3 mt-0.5"><i data-lucide="image" class="w-4 h-4 md:w-5 md:h-5"></i></div>
-                                <div><strong class="text-slate-800">Pazartesi (Statik):</strong> Torres ile Yeni Haftaya Başlangıç (Motivasyon) <br><span class="text-amber-500 text-[10px] md:text-xs font-semibold inline-block mt-1">STORY: Sendromsuz Pazartesi</span></div>
+                                <div><strong class="text-slate-800">Pazartesi (Statik):</strong> Ayın KGM Kampanyası (Kredi/Takas Desteği) <br><span class="text-amber-500 text-[10px] md:text-xs font-semibold inline-block mt-1">STORY: Kampanya Hatırlatması</span></div>
                             </li>
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-blue-500 mr-3 mt-0.5"><i data-lucide="video" class="w-4 h-4 md:w-5 md:h-5"></i></div>
@@ -300,11 +315,11 @@
                             </li>
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-blue-500 mr-3 mt-0.5"><i data-lucide="video" class="w-4 h-4 md:w-5 md:h-5"></i></div>
-                                <div><strong class="text-slate-800">Cuma (Reels):</strong> ASMR: Rexton Kapı ve Motor Sesi (Aesthetic)</div>
+                                <div><strong class="text-slate-800">Cuma (Reels):</strong> 2Y Otomotiv Showroom Turu (Güven İnşası)</div>
                             </li>
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-green-500 mr-3 mt-0.5"><i data-lucide="image" class="w-4 h-4 md:w-5 md:h-5"></i></div>
-                                <div><strong class="text-slate-800">Cumartesi (Statik):</strong> Hafta Sonu Rotası: SsangYong ile Doğaya Kaçış</div>
+                                <div><strong class="text-slate-800">Cumartesi (Statik):</strong> Türkiye'nin Her Yerine 2Y Otomotiv Güvencesiyle Teslimat</div>
                             </li>
                         </ul>
                     </div>
@@ -319,7 +334,7 @@
                         <ul class="divide-y divide-slate-100 text-xs md:text-sm">
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-green-500 mr-3 mt-0.5"><i data-lucide="image" class="w-4 h-4 md:w-5 md:h-5"></i></div>
-                                <div><strong class="text-slate-800">Pazartesi (Statik):</strong> Korando Güvenlik Asistanları (Aile Odaklı) <br><span class="text-amber-500 text-[10px] md:text-xs font-semibold inline-block mt-1">STORY: Soru-Cevap Kutusu</span></div>
+                                <div><strong class="text-slate-800">Pazartesi (Statik):</strong> Korando Güvenlik Asistanları (Aile Odaklı) <br><span class="text-amber-500 text-[10px] md:text-xs font-semibold inline-block mt-1">STORY: Soru-Cevap (WhatsApp'a Yönlendirme)</span></div>
                             </li>
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-blue-500 mr-3 mt-0.5"><i data-lucide="video" class="w-4 h-4 md:w-5 md:h-5"></i></div>
@@ -327,7 +342,7 @@
                             </li>
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-green-500 mr-3 mt-0.5"><i data-lucide="image" class="w-4 h-4 md:w-5 md:h-5"></i></div>
-                                <div><strong class="text-slate-800">Çarşamba (Statik):</strong> Müşteri Teslimat Karesi (Mutlu Müşteri / Güven)</div>
+                                <div><strong class="text-slate-800">Çarşamba (Statik):</strong> 2Y Otomotiv'den Müşteri Teslimat Karesi (Sosyal Kanıt)</div>
                             </li>
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-blue-500 mr-3 mt-0.5"><i data-lucide="video" class="w-4 h-4 md:w-5 md:h-5"></i></div>
@@ -335,7 +350,7 @@
                             </li>
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-green-500 mr-3 mt-0.5"><i data-lucide="image" class="w-4 h-4 md:w-5 md:h-5"></i></div>
-                                <div><strong class="text-slate-800">Cumartesi (Statik):</strong> Aksesuarlarla SsangYong'unu Yarat <br><span class="text-amber-500 text-[10px] md:text-xs font-semibold inline-block mt-1">STORY: Hafta Sonu Planı</span></div>
+                                <div><strong class="text-slate-800">Cumartesi (Statik):</strong> Stoktaki Araçlar Kataloğu (Kaydırmalı/Carousel) <br><span class="text-amber-500 text-[10px] md:text-xs font-semibold inline-block mt-1">STORY: Hafta Sonu Planı</span></div>
                             </li>
                         </ul>
                     </div>
@@ -344,7 +359,7 @@
                 <!-- Hafta 3 -->
                 <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
                     <div class="bg-slate-50 px-4 py-3 border-b border-slate-200 font-bold text-slate-700 flex justify-between items-center">
-                        <span>3. Hafta (Odak: Bilgi & Kampanya)</span>
+                        <span>3. Hafta (Odak: Bilgi & Dönüşüm)</span>
                     </div>
                     <div class="p-0">
                         <ul class="divide-y divide-slate-100 text-xs md:text-sm">
@@ -354,15 +369,15 @@
                             </li>
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-blue-500 mr-3 mt-0.5"><i data-lucide="video" class="w-4 h-4 md:w-5 md:h-5"></i></div>
-                                <div><strong class="text-slate-800">Salı (Reels):</strong> Showroom'dan Kısa Bilgi: "Neden Torres?"</div>
+                                <div><strong class="text-slate-800">Salı (Reels):</strong> Satış Temsilcisinden Kısa Bilgi: "Neden Torres?"</div>
                             </li>
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-green-500 mr-3 mt-0.5"><i data-lucide="image" class="w-4 h-4 md:w-5 md:h-5"></i></div>
-                                <div><strong class="text-slate-800">Çarşamba (Statik):</strong> Ayın Finansman ve Kredi Kampanyası <br><span class="text-amber-500 text-[10px] md:text-xs font-semibold inline-block mt-1">STORY: Satış Temsilcimize Sorun</span></div>
+                                <div><strong class="text-slate-800">Çarşamba (Statik):</strong> Şehir Dışından Gelen Müşterilere Özel Teslimat <br><span class="text-amber-500 text-[10px] md:text-xs font-semibold inline-block mt-1">STORY: Online Görüntülü Araç Sunumu Randevusu</span></div>
                             </li>
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-blue-500 mr-3 mt-0.5"><i data-lucide="video" class="w-4 h-4 md:w-5 md:h-5"></i></div>
-                                <div><strong class="text-slate-800">Cuma (Reels):</strong> Ankara Showroom Turu / Yeni Gelen Araçlar</div>
+                                <div><strong class="text-slate-800">Cuma (Reels):</strong> ASMR: Rexton Kapı ve Motor Sesi (Aesthetic)</div>
                             </li>
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-green-500 mr-3 mt-0.5"><i data-lucide="image" class="w-4 h-4 md:w-5 md:h-5"></i></div>
@@ -375,17 +390,17 @@
                 <!-- Hafta 4 -->
                 <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
                     <div class="bg-slate-50 px-4 py-3 border-b border-slate-200 font-bold text-slate-700 flex justify-between items-center">
-                        <span>4. Hafta (Odak: Sosyal Kanıt & Karar)</span>
+                        <span>4. Hafta (Odak: Karar & Ulusal Satış)</span>
                     </div>
                     <div class="p-0">
                         <ul class="divide-y divide-slate-100 text-xs md:text-sm">
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-green-500 mr-3 mt-0.5"><i data-lucide="image" class="w-4 h-4 md:w-5 md:h-5"></i></div>
-                                <div><strong class="text-slate-800">Pazartesi (Statik):</strong> Yedek Parça ve Ankara Servis Güvencemiz</div>
+                                <div><strong class="text-slate-800">Pazartesi (Statik):</strong> Yedek Parça ve Servis Güvencemiz</div>
                             </li>
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-blue-500 mr-3 mt-0.5"><i data-lucide="video" class="w-4 h-4 md:w-5 md:h-5"></i></div>
-                                <div><strong class="text-slate-800">Salı (Reels):</strong> Müşteri Deneyimi: Ankara Yollarında 1 Ay</div>
+                                <div><strong class="text-slate-800">Salı (Reels):</strong> Türkiye'nin Her Yerinden Tek Tıkla Online Sipariş Rehberi</div>
                             </li>
                             <li class="flex items-start p-3 md:p-4 hover:bg-slate-50 transition-colors">
                                 <div class="text-green-500 mr-3 mt-0.5"><i data-lucide="image" class="w-4 h-4 md:w-5 md:h-5"></i></div>
@@ -405,37 +420,11 @@
             </div>
         </div>
 
-        <!-- --- TAB: REKLAM --- -->
-        <div id="reklam" class="tab-content">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 md:gap-6">
-                <div class="bg-white p-5 md:p-8 rounded-xl md:rounded-2xl border-t-4 border-blue-500 shadow-sm relative overflow-hidden">
-                    <div class="absolute top-0 right-0 bg-blue-50 w-24 h-24 md:w-32 md:h-32 rounded-bl-full -z-0 opacity-80"></div>
-                    <div class="h-10 w-10 md:h-12 md:w-12 bg-blue-600 text-white rounded-lg flex items-center justify-center mb-4 md:mb-6 relative z-10"><i data-lucide="search" class="w-5 h-5 md:w-6 md:h-6"></i></div>
-                    <h3 class="font-bold text-lg md:text-xl mb-2 md:mb-3 text-slate-800 relative z-10">Google Ads (Performans Odaklı)</h3>
-                    <p class="text-slate-600 text-xs md:text-sm mb-4 md:mb-5 leading-relaxed relative z-10">Niyeti belli olan (araba arayan) kitleyi doğrudan yakalamak ve rakiplerin (Dacia, Nissan, Kia vb.) aramalarında alternatif olarak çıkmak.</p>
-                    <ul class="text-xs md:text-sm text-slate-600 space-y-2 md:space-y-3 border-t pt-4 border-slate-100 relative z-10">
-                        <li class="flex items-start"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 mt-0.5 flex-shrink-0"></i> <span><strong>Arama Ağı:</strong> "Ankara 4x4 araç", "Torres fiyat Ankara"</span></li>
-                        <li class="flex items-start"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 mt-0.5 flex-shrink-0"></i> <span><strong>Aksiyon:</strong> Web sitesi formu, Harita yol tarifi, Telefon araması</span></li>
-                    </ul>
-                </div>
-                <div class="bg-white p-5 md:p-8 rounded-xl md:rounded-2xl border-t-4 border-purple-500 shadow-sm relative overflow-hidden">
-                    <div class="absolute top-0 right-0 bg-purple-50 w-24 h-24 md:w-32 md:h-32 rounded-bl-full -z-0 opacity-80"></div>
-                    <div class="h-10 w-10 md:h-12 md:w-12 bg-purple-600 text-white rounded-lg flex items-center justify-center mb-4 md:mb-6 relative z-10"><i data-lucide="instagram" class="w-5 h-5 md:w-6 md:h-6"></i></div>
-                    <h3 class="font-bold text-lg md:text-xl mb-2 md:mb-3 text-slate-800 relative z-10">Meta Reklamları (Lead Gen)</h3>
-                    <p class="text-slate-600 text-xs md:text-sm mb-4 md:mb-5 leading-relaxed relative z-10">Sosyal medyada hedef kitleyi görsel olarak etkileyip, "Test Sürüşü Formu Toplama" reklamları ile iletişim datası (Lead) elde etmek.</p>
-                    <ul class="text-xs md:text-sm text-slate-600 space-y-2 md:space-y-3 border-t pt-4 border-slate-100 relative z-10">
-                        <li class="flex items-start"><i data-lucide="chevron-right" class="w-4 h-4 text-purple-500 mr-2 mt-0.5 flex-shrink-0"></i> <span><strong>Hedefleme:</strong> Ankara içi 25-55 yaş, otomobil tutkunları.</span></li>
-                        <li class="flex items-start"><i data-lucide="chevron-right" class="w-4 h-4 text-purple-500 mr-2 mt-0.5 flex-shrink-0"></i> <span><strong>Aksiyon:</strong> Facebook/Instagram içi iletişim formu doldurma (İsim, Telefon).</span></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
         <!-- --- TAB: FİYAT TEKLİFİ --- -->
         <div id="fiyat" class="tab-content max-w-5xl mx-auto">
             <div class="text-center mb-6 md:mb-10 px-2">
-                <h3 class="text-2xl md:text-3xl lg:text-4xl font-bold text-slate-800 leading-tight">Dijital Büyüme ve Pazarlama Yatırımı</h3>
-                <p class="text-sm md:text-base text-slate-500 mt-2 md:mt-3">SsangYong Ankara bayisi için 360 derece dijital varlık yönetimi.</p>
+                <h3 class="text-2xl md:text-3xl lg:text-4xl font-bold text-slate-800 leading-tight">2Y Otomotiv İş Birliği ve Yatırımı</h3>
+                <p class="text-sm md:text-base text-slate-500 mt-2 md:mt-3">Mui Medya güvencesiyle 360 derece dijital varlık ve reklam yönetimi.</p>
             </div>
 
             <div class="bg-white rounded-xl md:rounded-2xl shadow-xl border border-blue-100 overflow-hidden relative flex flex-col md:hover:scale-[1.01] transition-transform mx-auto">
@@ -471,10 +460,10 @@
                         <div>
                             <h5 class="font-bold text-slate-800 mb-3 md:mb-5 flex items-center text-base md:text-lg bg-slate-50 p-2 md:p-3 rounded-lg border border-slate-100"><i data-lucide="bar-chart-3" class="w-5 h-5 mr-2 text-blue-500"></i> Reklam & Optimizasyon</h5>
                             <ul class="space-y-3 md:space-y-4 text-xs md:text-sm text-slate-600 px-1 md:px-2">
-                                <li class="flex items-start"><i data-lucide="check-circle-2" class="w-4 h-4 md:w-5 md:h-5 text-green-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span class="leading-relaxed">Lokal SEO ve Google Maps (Harita) optizimasyonu.</span></li>
-                                <li class="flex items-start"><i data-lucide="check-circle-2" class="w-4 h-4 md:w-5 md:h-5 text-green-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span class="leading-relaxed">Google Ads Arama Ağı kampanya yönetimi.</span></li>
-                                <li class="flex items-start"><i data-lucide="check-circle-2" class="w-4 h-4 md:w-5 md:h-5 text-green-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span class="leading-relaxed">Meta (Facebook/Instagram) Test Sürüşü "Lead" (Talep Formu) reklam yönetimi.</span></li>
-                                <li class="flex items-start"><i data-lucide="check-circle-2" class="w-4 h-4 md:w-5 md:h-5 text-green-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span class="leading-relaxed">Aylık performans raporlaması.</span></li>
+                                <li class="flex items-start"><i data-lucide="check-circle-2" class="w-4 h-4 md:w-5 md:h-5 text-green-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span class="leading-relaxed"><strong>Türkiye Geneli Reklam Yönetimi:</strong> Sadece Ankara değil, 81 ile satış getirecek ulusal kampanya kurguları.</span></li>
+                                <li class="flex items-start"><i data-lucide="check-circle-2" class="w-4 h-4 md:w-5 md:h-5 text-green-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span class="leading-relaxed"><strong>SEO:</strong> "Ankara SsangYong Bayi" ve Türkiye geneli "KGM SsangYong" optimizasyonları.</span></li>
+                                <li class="flex items-start"><i data-lucide="check-circle-2" class="w-4 h-4 md:w-5 md:h-5 text-green-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span class="leading-relaxed"><strong>Google Ads (Performance Max):</strong> Arama Ağı ve "Mağaza Ziyareti" hedefleri.</span></li>
+                                <li class="flex items-start"><i data-lucide="check-circle-2" class="w-4 h-4 md:w-5 md:h-5 text-green-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span class="leading-relaxed"><strong>Meta Ads:</strong> Dönüşüm odaklı Form (Lead) reklamları.</span></li>
                             </ul>
                         </div>
                     </div>
@@ -484,7 +473,7 @@
                         <i data-lucide="alert-circle" class="w-5 h-5 md:w-6 md:h-6 text-amber-500 mr-0 sm:mr-3 mb-2 sm:mb-0 flex-shrink-0 sm:mt-0.5"></i>
                         <div class="text-xs md:text-sm text-amber-900 leading-relaxed">
                             <strong class="block mb-1 text-amber-700">Önemli Notlar:</strong>
-                            <p class="mb-1.5">1. Reklam mecralarına ödenecek sponsorlu bütçeler bu rakama dahil değildir; reklam bütçeleri aylık <strong>kreatif toplantılarda</strong> kararlaştırılıp ayrıca yönetilecektir.</p>
+                            <p class="mb-1.5">1. Reklam mecralarına ödenecek sponsorlu bütçeler bu rakama dahil değildir; lokal ve Türkiye geneli kampanya bütçeleri aylık <strong>kreatif toplantılarda</strong> kararlaştırılıp ayrıca yönetilecektir.</p>
                             <p>2. <strong>Prodüksiyon (Showroom saha çekimi, profesyonel kamera/drone vb.) hizmetleri bu pakete dahil değildir.</strong> Çekim gereksinimleri kreatif toplantı ile belirlenecek ve istenirse ayrıca tekliflendirilecektir. İçerikler, markanın sağladığı/sağlayacağı global materyaller üzerinden kurgulanacaktır.</p>
                         </div>
                     </div>
@@ -494,10 +483,10 @@
             <!-- CTA Yönlendirme Alanı -->
             <div class="mt-8 md:mt-12 bg-white p-5 md:p-8 rounded-xl md:rounded-2xl border border-slate-200 flex flex-col sm:flex-row items-center justify-between shadow-md text-center sm:text-left gap-4 sm:gap-6">
                 <div class="flex-1">
-                    <h4 class="font-bold text-slate-800 text-lg md:text-xl">SsangYong Ankara İçin Vites Büyütelim</h4>
-                    <p class="text-slate-500 text-xs md:text-sm mt-1.5 md:mt-2">Stratejiyi ve teklifi onaylıyorsanız işlemlere bugün başlayabiliriz.</p>
+                    <h4 class="font-bold text-slate-800 text-lg md:text-xl">Türkiye'nin Dört Bir Yanına 2Y Otomotiv Gücü</h4>
+                    <p class="text-slate-500 text-xs md:text-sm mt-1.5 md:mt-2">Stratejiyi ve teklifi onaylıyorsanız dijital operasyonlara bugün başlayabiliriz.</p>
                 </div>
-                <a href="https://wa.me/905322426012?text=Merhaba,%20SsangYong%20Ankara%20dijital%20strateji%20ve%20fiyat%20teklifini%20onayl%C4%B1yorum.%20Ba%C5%9Flayabiliriz!" target="_blank" class="w-full sm:w-auto bg-blue-600 hover:bg-blue-700 text-white font-bold py-3.5 md:py-4 px-6 md:px-8 rounded-lg md:rounded-xl transition-all flex items-center justify-center shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 text-sm md:text-base flex-shrink-0">
+                <a href="https://wa.me/905322426012?text=Merhaba,%202Y%20Otomotiv%20dijital%20strateji%20ve%20fiyat%20teklifini%20onayl%C4%B1yorum.%20Ba%C5%9Flayabiliriz!" target="_blank" class="w-full sm:w-auto bg-blue-600 hover:bg-blue-700 text-white font-bold py-3.5 md:py-4 px-6 md:px-8 rounded-lg md:rounded-xl transition-all flex items-center justify-center shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 text-sm md:text-base flex-shrink-0">
                     <i data-lucide="check-circle" class="mr-2 w-5 h-5"></i> Teklifi Onayla
                 </a>
             </div>
@@ -520,13 +509,12 @@
 
     // Page titles mapping
     const titles = {
-        ozet: "Marka Özeti ve Hedefler",
-        kitle: "Hedef Kitle Personaları",
-        seo: "Lokal SEO ve Harita Yönetimi",
-        sosyal: "Sosyal Medya ve Otorite İnşası",
+        ozet: "2Y Otomotiv & Mui Medya İş Birliği",
+        seo: "D. SEO (Arama Motoru Optimizasyonu)",
+        sosyal: "C. Sosyal Medya Yönetimi & İçerik Üretimi",
+        reklam: "2. Hizmet Başlıkları ve Dönüşüm Stratejisi",
         takvim: "30 Günlük İçerik Takvimi",
-        reklam: "Performans Pazarlaması (Ads)",
-        fiyat: "Yatırım ve Kapsam Teklifi"
+        fiyat: "2Y Otomotiv İş Birliği ve Yatırımı"
     };
 
     // Tab switcher function
