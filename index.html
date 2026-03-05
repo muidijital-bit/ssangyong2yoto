@@ -81,6 +81,10 @@
                 <i data-lucide="smartphone" class="w-4 h-4 md:w-5 md:h-5"></i>
                 <span class="font-medium whitespace-nowrap">Sosyal Medya</span>
             </button>
+            <button onclick="showTab('produksiyon', this)" class="sidebar-item w-auto md:w-full flex-shrink-0 flex items-center space-x-2 md:space-x-3 px-3 md:px-4 py-2.5 md:py-3 rounded-lg transition-all text-slate-300 hover:bg-slate-800 hover:text-white text-sm md:text-base">
+                <i data-lucide="clapperboard" class="w-4 h-4 md:w-5 md:h-5"></i>
+                <span class="font-medium whitespace-nowrap">Prodüksiyon & Çekim</span>
+            </button>
             <button onclick="showTab('reklam', this)" class="sidebar-item w-auto md:w-full flex-shrink-0 flex items-center space-x-2 md:space-x-3 px-3 md:px-4 py-2.5 md:py-3 rounded-lg transition-all text-slate-300 hover:bg-slate-800 hover:text-white text-sm md:text-base">
                 <i data-lucide="bar-chart-2" class="w-4 h-4 md:w-5 md:h-5"></i>
                 <span class="font-medium whitespace-nowrap">Reklam & KPI</span>
@@ -214,8 +218,81 @@
                     <div class="text-blue-600 bg-blue-50 p-3 rounded-xl flex-shrink-0"><i data-lucide="message-circle" class="w-6 h-6 md:w-8 md:h-8"></i></div>
                     <div>
                         <h4 class="font-bold text-slate-800 text-base md:text-lg">İnteraktif İletişim</h4>
-                        <p class="text-xs md:text-sm text-slate-600 mt-1.5 leading-relaxed">"Kırmızı Torres mi, Orman Yeşili mi?" gibi anketler, soru-cevap etkinlikleri ve DM üzerinden sıcak etkileşim kuran hikaye (Story) akışları.</p>
+                        <p class="text-xs md:text-sm text-slate-600 mt-1.5 leading-relaxed">Renk tercihleri, anketler, soru-cevap etkinlikleri ve DM üzerinden sıcak etkileşim kuran hikaye (Story) akışları.</p>
                     </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- --- TAB: PRODÜKSİYON & ÇEKİM (YENİ) --- -->
+        <div id="produksiyon" class="tab-content space-y-6">
+            <div class="bg-slate-900 rounded-xl md:rounded-2xl p-6 md:p-8 text-white shadow-xl overflow-hidden relative">
+                <div class="absolute top-0 right-0 bg-blue-600 w-32 h-32 rounded-bl-full -z-0 opacity-20"></div>
+                
+                <div class="flex flex-col md:flex-row md:items-center justify-between mb-8 relative z-10">
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-bold flex items-center"><i data-lucide="clapperboard" class="w-6 h-6 md:w-8 md:h-8 mr-3 text-blue-400"></i> Profesyonel Video Prodüksiyon</h3>
+                        <p class="text-slate-300 mt-2 text-sm md:text-base">Sahada başlayan ve ekranda mükemmelleşen yüksek nitelikli araç kurguları.</p>
+                    </div>
+                    <div class="mt-4 md:mt-0 inline-block bg-slate-800 border border-slate-700 px-4 py-2 rounded-lg text-sm text-blue-300 font-semibold tracking-wide">
+                        1 GÜNLÜK SAHA ÇEKİMİ
+                    </div>
+                </div>
+
+                <!-- Deliverables & Content Types -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8 relative z-10">
+                    <div class="bg-slate-800/60 p-5 rounded-xl border border-slate-700">
+                        <h4 class="font-bold text-blue-400 mb-3 flex items-center"><i data-lucide="check-square" class="w-5 h-5 mr-2"></i> Çıktı & Teslimat</h4>
+                        <p class="text-slate-200 text-sm leading-relaxed mb-2">Tamamen amaca ve hedefe yönelik kurgulanmış, sosyal medya dinamiklerine uygun <strong>4 Adet Nitelikli Reels (Kısa Video).</strong></p>
+                        <p class="text-slate-200 text-sm leading-relaxed mb-3"><strong>Teslim Süresi:</strong> Çekim gününden itibaren maksimum 7 gündür.</p>
+                        <p class="text-slate-400 text-xs italic">* Her bir video maksimum 1 - 1.5 dakikalık süreyi aşmayacak şekilde, izleyiciyi sıkmadan dönüşüm sağlayacak hızda kurgulanır.</p>
+                    </div>
+                    <div class="bg-slate-800/60 p-5 rounded-xl border border-slate-700">
+                        <h4 class="font-bold text-blue-400 mb-3 flex items-center"><i data-lucide="film" class="w-5 h-5 mr-2"></i> Çekim Türleri & Alternatifler</h4>
+                        <ul class="space-y-2 text-sm text-slate-200">
+                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-1 flex-shrink-0 mt-0.5"></i> <strong>ASMR:</strong> Araç içi doku, malzeme kalitesi ve motor sesi.</li>
+                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-1 flex-shrink-0 mt-0.5"></i> <strong>Röportaj:</strong> Satış danışmanı bilgilendirmesi veya müşteri görüşü.</li>
+                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-1 flex-shrink-0 mt-0.5"></i> <strong>CTA / Kampanya:</strong> Doğrudan "Hemen Arayın" odaklı stok duyuruları.</li>
+                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-1 flex-shrink-0 mt-0.5"></i> <strong>Özellik ve Detay:</strong> Estetik özellik ve donanım detay videoları.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Process Workflow -->
+                <h4 class="font-bold text-white mb-4 text-lg relative z-10 border-b border-slate-700 pb-2">3 Aşamalı Profesyonel Üretim Süreci</h4>
+                <div class="space-y-4 text-sm relative z-10">
+                    <div class="flex items-start">
+                        <div class="w-8 h-8 rounded-full bg-blue-900/50 border border-blue-500 text-blue-400 font-bold flex items-center justify-center flex-shrink-0 mr-4">1</div>
+                        <div>
+                            <strong class="text-blue-300 block mb-1">Ön Hazırlık (Pre-Prodüksiyon)</strong>
+                            <p class="text-slate-300 leading-relaxed">Çekim gününden önce içerik planlaması ve senaryolar hazırlanır. 2Y Otomotiv yönetimine sunulup onaylatılır. Çekim günü için mekan, araç temizliği ve gerekli şartların sağlanması organize edilir.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-8 h-8 rounded-full bg-blue-900/50 border border-blue-500 text-blue-400 font-bold flex items-center justify-center flex-shrink-0 mr-4">2</div>
+                        <div>
+                            <strong class="text-blue-300 block mb-1">Çekim Günü (Saha Operasyonu)</strong>
+                            <p class="text-slate-300 leading-relaxed">Showroom veya dış mekanda <strong>maksimum 8-10 saatlik (1 Tam Gün)</strong> planlı çalışma gerçekleştirilir. Profesyonel yaka mikrofonu ile kusursuz ses kaydı alınır. Çekim sırasında ışık, görüntü kalitesi vb. içerikleri görebilir ve anlık onay verebilirsiniz.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-8 h-8 rounded-full bg-blue-900/50 border border-blue-500 text-blue-400 font-bold flex items-center justify-center flex-shrink-0 mr-4">3</div>
+                        <div>
+                            <strong class="text-blue-300 block mb-1">Post-Prodüksiyon (Kurgu ve Teslimat)</strong>
+                            <p class="text-slate-300 leading-relaxed">Görüntü yönetmenimiz tarafından profesyonel renk düzenlemesi (Color Grading), ses miksajı, ritmik kurgu ve platformlara uygun dinamik altyazı/grafik eklemeleri yapılır.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Strict Business Terms -->
+                <div class="mt-8 bg-slate-800/80 border-l-4 border-l-amber-500 rounded-r-xl p-5 relative z-10">
+                    <h5 class="font-bold text-amber-400 flex items-center mb-2"><i data-lucide="shield-alert" class="w-5 h-5 mr-2"></i> Profesyonel Çalışma Şartları & Revizyon Politikası</h5>
+                    <p class="text-slate-300 text-xs md:text-sm leading-relaxed text-justify mb-3">
+                        Bu hizmet; doğaçlama değil, tamamen ön planlamaya, onaylı senaryolara ve profesyonel saha eforuna dayalı bir iş modelidir. <strong>Çekim sahada yapılır, onaylanır ve tamamlanır.</strong> Emek ve zaman maliyeti yüksek bir operasyon olduğu için hizmetin iptali veya ücret iadesi söz konusu değildir. Çekim sonrası teslim edilen ilk kurgular üzerinden; yeni bir çekim gerektirmeyecek ve <strong>sadece çekilen mevcut ham görüntüler arasından seçilmek kaydıyla maksimum 2 adet revizyon hakkınız</strong> bulunmaktadır.
+                    </p>
+                    <p class="text-amber-200 text-xs md:text-sm leading-relaxed text-justify">
+                        <strong>Kapsam Notu:</strong> Bu paket, bir aylık mid-level planlamalar için uygun olup belirtilen rakam <em>tanışma fiyatıdır</em>. <strong>Drone vb. özel çekim teknikleri, drone entegrasyonu ve yolda hareketli (road/rolling) çekimler bu pakete dahil değildir.</strong> Bu tür çekimler için planlama aşamasında ayrıca fiyat alınız.
+                    </p>
                 </div>
             </div>
         </div>
@@ -249,7 +326,7 @@
                     <p class="text-slate-500 text-xs md:text-sm mb-4 font-semibold uppercase tracking-wider relative z-10">Instagram & Facebook</p>
                     <ul class="text-xs md:text-sm text-slate-600 space-y-3 md:space-y-4 border-t pt-4 border-slate-100 relative z-10 flex-1">
                         <li class="flex items-start"><i data-lucide="clipboard-list" class="w-4 h-4 md:w-5 md:h-5 text-purple-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span><strong>Potansiyel Müşteri Formları (Lead Gen):</strong> Araçla ilgilenen kişilerin web sitesine gitmesine gerek kalmadan; Ad-Soyad, Telefon ve İlgilendiği Model bilgilerini bıraktığı hızlı form yapıları.</span></li>
-                        <li class="flex items-start"><i data-lucide="layout-grid" class="w-4 h-4 md:w-5 md:h-5 text-purple-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span><strong>Dönüşüm Odaklı Katalog:</strong> Mevcut stoktaki araçların (Musso, Korando, vb.) teknik detay ve fiyat avantajlarını içeren, doğrudan DM veya WhatsApp'a yönlendiren görsel setleri.</span></li>
+                        <li class="flex items-start"><i data-lucide="layout-grid" class="w-4 h-4 md:w-5 md:h-5 text-purple-500 mr-2 md:mr-3 mt-0.5 flex-shrink-0"></i> <span><strong>Dönüşüm Odaklı Katalog:</strong> Mevcut stoktaki araçların teknik detay ve fiyat avantajlarını içeren, doğrudan DM veya WhatsApp'a yönlendiren görsel setleri.</span></li>
                     </ul>
                 </div>
             </div>
@@ -422,12 +499,8 @@
 
         <!-- --- TAB: FİYAT TEKLİFİ --- -->
         <div id="fiyat" class="tab-content max-w-5xl mx-auto">
-            <div class="text-center mb-6 md:mb-10 px-2">
-                <h3 class="text-2xl md:text-3xl lg:text-4xl font-bold text-slate-800 leading-tight">2Y Otomotiv İş Birliği ve Yatırımı</h3>
-                <p class="text-sm md:text-base text-slate-500 mt-2 md:mt-3">Mui Medya güvencesiyle 360 derece dijital varlık ve reklam yönetimi.</p>
-            </div>
-
-            <div class="bg-white rounded-xl md:rounded-2xl shadow-xl border border-blue-100 overflow-hidden relative flex flex-col md:hover:scale-[1.01] transition-transform mx-auto">
+            <!-- Dijital Pazarlama Paketi -->
+            <div class="bg-white rounded-xl md:rounded-2xl shadow-xl border border-blue-100 overflow-hidden relative flex flex-col md:hover:scale-[1.01] transition-transform mx-auto mb-8 mt-2">
                 <!-- Badge -->
                 <div class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white text-center py-2 md:py-3 px-2 text-[10px] sm:text-xs md:text-sm font-bold tracking-widest uppercase shadow-md relative z-10">
                     <i data-lucide="star" class="inline w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-2 align-text-bottom"></i> İLK 2 AY AVANTAJLI FİYATLANDIRMA <i data-lucide="star" class="inline w-3 h-3 md:w-4 md:h-4 ml-1 md:ml-2 align-text-bottom"></i>
@@ -467,16 +540,43 @@
                             </ul>
                         </div>
                     </div>
-
-                    <!-- Uyarı / Not Bölümü -->
-                    <div class="mt-8 md:mt-10 bg-amber-50 rounded-lg md:rounded-xl p-4 md:p-5 border border-amber-200 flex flex-col sm:flex-row items-start">
-                        <i data-lucide="alert-circle" class="w-5 h-5 md:w-6 md:h-6 text-amber-500 mr-0 sm:mr-3 mb-2 sm:mb-0 flex-shrink-0 sm:mt-0.5"></i>
-                        <div class="text-xs md:text-sm text-amber-900 leading-relaxed">
-                            <strong class="block mb-1 text-amber-700">Önemli Notlar:</strong>
-                            <p class="mb-1.5">1. Reklam mecralarına ödenecek sponsorlu bütçeler bu rakama dahil değildir; lokal ve Türkiye geneli kampanya bütçeleri aylık <strong>kreatif toplantılarda</strong> kararlaştırılıp ayrıca yönetilecektir.</p>
-                            <p>2. <strong>Prodüksiyon (Showroom saha çekimi, profesyonel kamera/drone vb.) hizmetleri bu pakete dahil değildir.</strong> Çekim gereksinimleri kreatif toplantı ile belirlenecek ve istenirse ayrıca tekliflendirilecektir. İçerikler, markanın sağladığı/sağlayacağı global materyaller üzerinden kurgulanacaktır.</p>
+                    
+                    <!-- Önemli Notlar ve Ödeme Koşulları -->
+                    <div class="mt-8 bg-slate-50 rounded-lg p-5 border border-slate-200 flex flex-col sm:flex-row items-start">
+                        <i data-lucide="info" class="w-5 h-5 md:w-6 md:h-6 text-blue-500 mr-0 sm:mr-3 mb-3 sm:mb-0 flex-shrink-0 sm:mt-0.5"></i>
+                        <div class="text-xs md:text-sm text-slate-700 leading-relaxed w-full">
+                            <strong class="text-slate-800 text-sm md:text-base block mb-2">Önemli Hatırlatmalar ve Ödeme Koşulları:</strong>
+                            <ul class="space-y-2">
+                                <li class="flex items-start"><i data-lucide="arrow-right" class="w-4 h-4 text-slate-400 mr-2 mt-0.5 flex-shrink-0"></i> <span><strong>Reklam Bütçesi:</strong> Reklam mecralarına (Google/Meta) ödenecek sponsorlu harcama bütçeleri bu hizmet bedeline dahil değildir; bütçeler aylık kreatif toplantılarda kararlaştırılarak yönetilecektir.</span></li>
+                                <li class="flex items-start"><i data-lucide="arrow-right" class="w-4 h-4 text-slate-400 mr-2 mt-0.5 flex-shrink-0"></i> <span><strong>Tahsilat Planı:</strong> Operasyonel süreçlerin kesintisiz ve hızlı bir şekilde ilerlemesini sağlamak amacıyla, aylık hizmet (fee) bedeli <strong>her çalışma ayının ilk 5 iş günü içerisinde</strong> tahsil edilmektedir.</span></li>
+                            </ul>
                         </div>
                     </div>
+                </div>
+            </div>
+
+            <!-- Opsiyonel Prodüksiyon Paketi -->
+            <div class="bg-slate-900 rounded-xl md:rounded-2xl shadow-xl border border-slate-800 overflow-hidden relative flex flex-col">
+                <div class="absolute top-0 left-0 bg-blue-600 text-white text-[10px] md:text-xs font-bold px-4 py-1.5 rounded-br-lg uppercase tracking-wider">Profesyonel İçerik Üretimi</div>
+                <div class="p-5 sm:p-6 md:p-8 mt-4">
+                    <div class="flex flex-col lg:flex-row justify-between lg:items-center mb-5 border-b border-slate-700 pb-5">
+                        <div class="mb-4 lg:mb-0 text-center lg:text-left">
+                            <h4 class="text-lg sm:text-xl md:text-2xl font-bold text-white flex items-center justify-center lg:justify-start">
+                                <i data-lucide="clapperboard" class="w-5 h-5 md:w-6 md:h-6 mr-3 text-blue-400"></i> Profesyonel Prodüksiyon & Çekim
+                            </h4>
+                            <p class="text-xs md:text-sm text-slate-400 mt-1">1 Günlük Saha Operasyonu (Özel Ek Sözleşme ve Projelendirme)</p>
+                        </div>
+                        <div class="text-center lg:text-right bg-slate-800 p-4 rounded-xl border border-slate-700 flex-shrink-0">
+                            <div class="text-2xl sm:text-3xl font-bold text-blue-400 tracking-tight">35.000<span class="text-lg text-slate-400 font-medium ml-1">₺</span></div>
+                            <div class="text-[10px] md:text-xs text-slate-400 font-semibold uppercase tracking-wide mt-1">+ KDV / PROJE</div>
+                        </div>
+                    </div>
+                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4 text-xs md:text-sm text-slate-300">
+                        <li class="flex items-start"><i data-lucide="check" class="w-4 h-4 text-blue-500 mr-2 mt-0.5 flex-shrink-0"></i> <span>Maksimum 8-10 saatlik 1 Tam Gün saha çekimi.</span></li>
+                        <li class="flex items-start"><i data-lucide="check" class="w-4 h-4 text-blue-500 mr-2 mt-0.5 flex-shrink-0"></i> <span>Amaca yönelik yüksek nitelikli 4 Adet Reels kurgusu (7 Günde Teslim).</span></li>
+                        <li class="flex items-start"><i data-lucide="check" class="w-4 h-4 text-blue-500 mr-2 mt-0.5 flex-shrink-0"></i> <span>ASMR, CTA, Röportaj ve Özellik/Detay konseptleri.</span></li>
+                        <li class="flex items-start"><i data-lucide="check" class="w-4 h-4 text-blue-500 mr-2 mt-0.5 flex-shrink-0"></i> <span>Aylık mid-level planlamaya uygun tanışma paketidir. (Drone/Road çekimleri hariçtir).</span></li>
+                    </ul>
                 </div>
             </div>
 
@@ -512,6 +612,7 @@
         ozet: "2Y Otomotiv & Mui Medya İş Birliği",
         seo: "D. SEO (Arama Motoru Optimizasyonu)",
         sosyal: "C. Sosyal Medya Yönetimi & İçerik Üretimi",
+        produksiyon: "Profesyonel Video Prodüksiyon",
         reklam: "2. Hizmet Başlıkları ve Dönüşüm Stratejisi",
         takvim: "30 Günlük İçerik Takvimi",
         fiyat: "2Y Otomotiv İş Birliği ve Yatırımı"
